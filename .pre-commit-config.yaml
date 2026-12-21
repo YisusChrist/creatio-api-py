@@ -103,7 +103,7 @@ repos:
     hooks:
       - id: black
   - repo: https://github.com/pycqa/isort
-    rev: 10.0.0b3
+    rev: 10.0.0b4
     hooks:
       - args:
           - --profile
@@ -112,7 +112,7 @@ repos:
         language_version: "3.12"
         name: isort (python)
   - repo: https://github.com/commitizen-tools/commitizen
-    rev: v4.20.1
+    rev: v4.20.6
     hooks:
       - id: commitizen
       - id: commitizen-branch
